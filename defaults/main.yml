@@ -116,3 +116,5 @@ libvirt_vm_console_log_path:
 # libvirt_vm_name:
 # libvirt_vm_memory_mb:
 # libvirt_vm_vcpus:
+libvirt_vm_ovmf_efi_firmware_path: "{{ libvirt_vm_OS_ovmf_efi_firmware_path }}"
+libvirt_vm_ovmf_efi_variable_store_path: "{{ libvirt_vm_OS_ovmf_efi_variable_store_path }}"
